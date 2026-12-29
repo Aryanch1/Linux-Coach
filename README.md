@@ -7,3 +7,5 @@ Explains and builds Linux shell commands safely: what each part does, the exact 
 Use the `/linux-coach` command followed by the details the skill needs, or say "Linux command to" or "How do I do this in terminal".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
